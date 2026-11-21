@@ -61295,6 +61295,130 @@
       "contractVersion": 3,
       "model": "gpt-5-mini",
       "responseId": "resp_0cf86ba775deda11006afba685b0c887d19ca4c1bf195115e9"
+    },
+    {
+      "decision": "watchlist",
+      "title": "Micron Stock Price Forecast: Stock May Hit $509 as AI Memory Shortage and NAND Price Cut Expectations Coexist",
+      "fact": "Medienbericht (TradingKey via Google News RSS) behauptet, Micron-Aktie könne $509 erreichen, gestützt auf eine kombinierte These aus AI-getriebener Memory‑Knappheit und erwarteten NAND‑Preissenkungen.",
+      "placement": "Global / Kapitalmarkt: Micron Technology (Aktienkurs), Themenschwerpunkt Memory (DRAM, NAND) — publiziert 2026-11-21.",
+      "mechanism": "Marktpreis‑Prognose basierend auf zwei konkurrierenden Narrativen: (a) anhaltende AI‑Memory‑Nachfrage (verknapptes Angebot erhöht Kurspotenzial) und (b) erwartete NAND‑Preisnachlässe (Kürzung der Margen‑Erwartungen für Storage‑Player). Keine primären Belege für direkte qualifizierte Lieferungs‑, Vertrags‑ oder Shipment‑Daten in der vorgelegten Quelle.",
+      "predictionId": "",
+      "predictionImpact": "",
+      "falsifier": "Bis zum 2027-02-21 (US‑Börsenschluss) existiert kein täglicher Schlusskurs von Micron (Ticker: MU) ≥ US$509; falls kein Schlusskurs ≥ US$509 vorliegt, ist die konkretere Preisprognose gescheitert.",
+      "nextReview": "2026-12-21",
+      "eventDate": "2026-11-21",
+      "novelty": "Die Meldung ist eine kurzfristige, produkt‑/aktienbezogene Kursprognose ohne primäre, überprüfbare Lieferschein-/Shipment‑ oder Vertragsdaten; kein neues, direkt quantifizierbares Marktereignis zur Untermauerung.",
+      "duplicateOf": "",
+      "evidenceStatus": "NOT PROVEN",
+      "classification": "Signal",
+      "scoreBreakdown": {
+        "sourceQuality": 5,
+        "novelty": 5,
+        "thesisRelevance": 10,
+        "forecastImpact": 5,
+        "falsifiability": 5,
+        "timeSensitivity": 5
+      },
+      "markets": [
+        "dram",
+        "nand",
+        "ai_infrastructure"
+      ],
+      "driverScope": [
+        "demand",
+        "pricing",
+        "availability",
+        "aiDemand"
+      ],
+      "signal": "price_down",
+      "severity": 30,
+      "confidence": 40,
+      "indexImpact": false,
+      "indexEvidence": {
+        "metricType": "none",
+        "marketId": "",
+        "observation": ""
+      },
+      "redPencilPass": false,
+      "sources": [],
+      "reason": "Kein primärer Artikel oder Original‑Posting (TradingKey‑Original) konnte über die bereitgestellte Google‑News‑RSS‑URL verifiziert werden. Die Einreichung ist eine kurzfriste Aktienkurs‑Prognose / Meinungsäußerung ohne verifizierbare, primäre Belege (z. B. qualifizierte Shipments, verbindliche Multi‑Year LTAs, Unternehmens‑Guidance oder SEC‑Filing), die notwendig wären, um eine belastbare TAIL‑Aufnahme zu rechtfertigen. Zusätzlich ist die Formulierung typisch für promotete Aktienkommentare (preiszielbezogen) und nicht für ein atomar‑datiertes Marktereignis. Opposing evidence: umfangreiche Baseline‑Daten im TAIL‑Corpus zeigen simultane Signale für sowohl Preisaufwärtsdruck bei DRAM/HBM (capacity_lock, demand_up) als auch Kapazitätsausweitungen und Angebotspläne (capacity_relief, capacity_lock durch LTAs), was die vorgelegte duale Narrative (starker Knappheits‑Treiber + NAND‑Preissenkungen) widersprüchlich und unbestätigt macht. Folge: ohne primäre Quelle oder klar quantifizierbare Index‑Messung wird der Kandidat auf Watchlist gesetzt; kein VERIFIED DATA‑Status, kein Index‑Impact. Übersichts‑Folgemaßnahme: Nachprüfung auf Auffinden des Originalbeitrags oder ergänzende Primärdaten bis 2026-12-21 erforderlich.",
+      "candidateId": "5161da625e5dbc140eb7",
+      "candidateKey": "bddff7abb85ee53a2f8e14a6",
+      "reviewedAt": "2026-11-21T22:20:50.324Z",
+      "priorityScore": 35,
+      "gateReasons": [
+        "primary source not retrieved",
+        "missing predictionImpact",
+        "no named existing forecast/outlook",
+        "unverified evidence",
+        "red-pencil check incomplete",
+        "below admission threshold"
+      ],
+      "contractVersion": 3,
+      "model": "gpt-5-mini",
+      "responseId": "resp_00d2fa61f219747f006b021921d14887d2b85bfa7985e5cd0b"
+    },
+    {
+      "decision": "watchlist",
+      "title": "AMD and TSMC: What a Reported Foundry Cost Rise Reveals About the Fabless Supply Layer",
+      "fact": "Inbox-Quelle behauptet, dass ein berichteter Anstieg der Foundry-/Packaging‑Kosten (TSMC / CoWoS / ABF‑Substrate) strukturelle Preis- und Verfügbarkeitsauswirkungen für fabless Anbieter wie AMD nahelegt.",
+      "placement": "Global / Halbleiter‑Supply‑Layer (Foundry & Advanced Packaging) / Layer‑Update / kurzfristig‑mittelfristig (Q4 2026–H1 2027)",
+      "mechanism": "Höhere Foundry‑ und Advanced‑Packaging‑Gebühren (gemeldete Preiserhöhungen bzw. Angebotsverknappung bei CoWoS/ABF) erhöhen die Chip‑Herstellkosten, geben Preisdurchsetzungsspielraum an fabless OEMs (z.B. AMD) und verschärfen Backend‑Kapazitätsengpässe, was Vertrags‑ und Spotpreise sowie Lead‑Times für AI‑Serverkomponenten nach oben treiben könnte.",
+      "predictionId": "OUTLOOK-server_dram",
+      "predictionImpact": "Wenn Foundry/Packaging‑Kosten tatsächlich material ansteigen und an Kunden weitergegeben werden, verstärkt dies das OUTLOOK-server_dram‑Signal einer kurzfristig hohen Beschaffungsrisikosituation (price_up / negative_supply), indem es Vertrags‑ und Spotpreise stützt und mögliche Allokationen für Server‑DRAM verschärft.",
+      "falsifier": "Bis 2026-12-31: entweder (A) eine bestätigte Primärquelle (TSMC, Amkor, ASE, TrendForce) veröffentlicht eine formelle, datierten Ankündigung einer flächendeckenden Foundry/CoWoS/ABF‑Preissteigerung (mit Prozentangabe) ODER (B) AMD/andere große Fabless‑Kunden veröffentlichen dokumentierte, datierte Preiserhöhungen für Enterprise‑GPU/CPU/Accelerator‑SKUs, die explizit Foundry/Packaging‑Kostenreferenzen enthalten. Fehlen beide, dann ist die ursächliche Transferkette nicht verifiziert.",
+      "nextReview": "2026-12-31",
+      "eventDate": "2026-09-17",
+      "novelty": "Mittel (behauptet neue, systemische Kostentransfers vom Foundry/Packaging‑Layer zu fabless Preisen; viele Teile der Behauptung sind bereits in Branchenberichten, aber die behauptete Kausalkette bleibt unbewiesen).",
+      "duplicateOf": "",
+      "evidenceStatus": "NOT PROVEN",
+      "classification": "Layer Update",
+      "scoreBreakdown": {
+        "sourceQuality": 10,
+        "novelty": 9,
+        "thesisRelevance": 16,
+        "forecastImpact": 12,
+        "falsifiability": 9,
+        "timeSensitivity": 9
+      },
+      "markets": [
+        "semiconductors"
+      ],
+      "driverScope": [
+        "pricing",
+        "availability"
+      ],
+      "signal": "price_up",
+      "severity": 40,
+      "confidence": 45,
+      "indexImpact": false,
+      "indexEvidence": {
+        "metricType": "none",
+        "marketId": "",
+        "observation": ""
+      },
+      "redPencilPass": false,
+      "sources": [
+        {
+          "url": "https://fourweekmba.com/ai-packaging-bottleneck-in-numbers-cowos-emib-abf/",
+          "label": "FourWeekMBA — \"The AI Packaging Bottleneck in Numbers: CoWoS, EMIB, ABF\" (primary inbox source review)",
+          "kind": "primary",
+          "supports": "Diskussion über Engpässe bei CoWoS/ABF, Meldungen zu erwarteten Preis‑/Lead‑Time‑Änderungen; FourWeekMBA aggregiert Commercial Times, TrendForce und weitere Berichte, stellt aber keine direkte TSMC/AMD‑Preisankündigung bereit."
+        }
+      ],
+      "reason": "Die Inbox‑Kurzangabe verweist auf ein FourWeekMBA‑Stück, das Lieferketten‑Engpässe, längere ABF‑Lead‑Times und berichtete Preiserwartungen bei CoWoS/Packaging zusammenfasst. Bei der Prüfung der ursprünglichen FourWeekMBA‑Seite (oben zitiert) findet sich eine sourcing‑Kette (TrendForce, Commercial Times, Intel‑Deck‑Exzerpte), jedoch keine direkte Primärbestätigung, dass TSMC formell eine universelle Foundry‑Preiserhöhung an Kunden für den angegebenen Termin angekündigt oder dass AMD verbindlich Preise erhöht hat. Gemäß TAIL‑Regeln erfordert Aufnahme als bestätigtes Signal: (1) eine atomare, datierte Primärquelle mit messbarer Einheit (z. B. TSMC‑Ankündigung „X % Foundry‑Fee Erhöhung per YYYY‑MM‑DD“ oder AMD‑Kundenmitteilung mit konkreten Preisänderungen) und (2) ein prüfbares Falsifier‑Kriterium. Beides fehlt derzeit in den geprüften Primärinhalten. Deshalb: Watchlist — beobachtenswert, weil plausibel und relevant für OUTLOOK‑server_dram (Pricing/Availability), aber nicht verifiziert. Nächste Überprüfung 2026-12-31; wenn bis dahin eine Primärankündigung (TSMC/Packaging‑Anbieter) oder dokumentierte AMD‑Preisweitergabe vorliegt, kann der Fall zur Annahme hochgestuft werden. Zusätzlich wurde versucht, die exakte FourWeekMBA‑Headline im Inbox‑Titel zu matchen; der aufgerufene FourWeekMBA‑Artikel fasst Packaging/Foundry‑Berichte zusammen, unterscheidet sich aber leicht im Titel — das ist ein zusätzlicher Red‑Flag für die Inbox‑Metadaten‑Integrität.",
+      "candidateId": "46e090ab2c1f794a9895",
+      "candidateKey": "76c801da48a568b08ef2cee1",
+      "reviewedAt": "2026-11-21T22:21:30.855Z",
+      "priorityScore": 65,
+      "gateReasons": [
+        "unverified evidence",
+        "red-pencil check incomplete",
+        "below admission threshold"
+      ],
+      "contractVersion": 3,
+      "model": "gpt-5-mini",
+      "responseId": "resp_0cfa3c56e476aa8f006b021942796887d2831e12b9069f93dd"
     }
   ]
 }
