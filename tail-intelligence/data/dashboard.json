@@ -2,34 +2,34 @@
   "schemaVersion": 3,
   "platformVersion": "3.2",
   "sourceOfTruth": "TAIL Knowledge Base",
-  "dataAsOf": "2026-11-21",
-  "analysisAsOf": "2026-11-21",
+  "dataAsOf": "2026-11-28",
+  "analysisAsOf": "2026-11-28",
   "indexEvidenceAsOf": "2026-09-11",
   "admissionReview": {
     "schemaVersion": 1,
-    "checkedAt": "2026-11-21T22:21:30.895Z",
-    "inboxUpdatedAt": "2026-11-21T22:10:46.537Z",
+    "checkedAt": "2026-11-28T14:22:02.877Z",
+    "inboxUpdatedAt": "2026-11-28T14:10:57.430Z",
     "status": "pending",
-    "candidates": 794,
-    "reviewed": 217,
+    "candidates": 816,
+    "reviewed": 218,
     "accepted": 22,
-    "watchlist": 184,
+    "watchlist": 185,
     "rejected": 11,
-    "pending": 620,
-    "oldestPendingAt": "2026-09-18T14:35:00.000Z",
-    "lastCompletedReviewAt": "2026-11-21T22:21:30.855Z",
+    "pending": 642,
+    "oldestPendingAt": "2026-09-19T17:18:38.000Z",
+    "lastCompletedReviewAt": "2026-11-28T14:22:02.834Z",
     "error": null,
     "batchErrors": [],
-    "rawCandidates": 1721,
+    "rawCandidates": 1766,
     "reviewCutoff": "2026-09-18T11:40:00Z",
     "historicalCandidatesSkipped": 1221,
     "triage": {
-      "archivedOpinions": 35,
-      "groupedDuplicates": 102
+      "archivedOpinions": 39,
+      "groupedDuplicates": 107
     },
     "lastRun": {
-      "startedAt": "2026-11-21T22:20:15.481Z",
-      "completedAt": "2026-11-21T22:21:30.900Z",
+      "startedAt": "2026-11-28T14:20:50.511Z",
+      "completedAt": "2026-11-28T14:22:02.884Z",
       "selected": 2,
       "reviewed": 2,
       "concurrency": 1,
@@ -37,7 +37,7 @@
       "limit": 2,
       "rateLimitRetries": 0,
       "timeoutRetries": 0,
-      "durationSeconds": 74,
+      "durationSeconds": 71,
       "budgetExhausted": false
     }
   },
@@ -100,13 +100,13 @@
     }
   ],
   "sourceDataAsOf": "2026-10-21",
-  "knowledgeBaseSyncedAt": "2026-11-21T22:21:31.114Z",
+  "knowledgeBaseSyncedAt": "2026-11-28T14:22:03.076Z",
   "dataFreshness": "current",
   "dataAgeDays": 0,
-  "evidenceAgeDays": 31,
-  "lastSuccessfulUpdate": "2026-11-21T22:21:33.143Z",
-  "lastForecastRun": "2026-11-21T22:21:33.143Z",
-  "newlyProcessedArticles": 406,
+  "evidenceAgeDays": 38,
+  "lastSuccessfulUpdate": "2026-11-28T14:22:04.921Z",
+  "lastForecastRun": "2026-11-28T14:22:04.921Z",
+  "newlyProcessedArticles": 438,
   "totalArticles": 205,
   "articleCount": 205,
   "processStatus": "warning",
@@ -162,17 +162,17 @@
   },
   "error": null,
   "warnings": [
-    "Evidenzprüfung offen: 620 Kandidaten ausstehend.",
+    "Evidenzprüfung offen: 642 Kandidaten ausstehend.",
     "14 operative Beobachtungen sind zur Nachprüfung fällig; keine automatische Entwarnung.",
     "Jüngste aufgenommene Quellenbeobachtung: 2026-10-21."
   ],
   "inbox": {
     "status": "ok",
-    "updatedAt": "2026-11-21T22:10:46.537Z",
-    "newItems": 406,
-    "totalItems": 23610,
+    "updatedAt": "2026-11-28T14:10:57.430Z",
+    "newItems": 438,
+    "totalItems": 24048,
     "duplicateItems": 300,
-    "relevantItems": 7451,
+    "relevantItems": 7597,
     "sourceErrors": []
   },
   "pipeline": {
@@ -182,19 +182,19 @@
         "id": "admission_review",
         "label": "Evidenzprüfung",
         "status": "warning",
-        "detail": "217 geprüft · 620 offen · 22 aufgenommen"
+        "detail": "218 geprüft · 642 offen · 22 aufgenommen"
       },
       {
         "id": "knowledge_base",
         "label": "TAIL Knowledge Base",
         "status": "ok",
-        "detail": "205 Artikel · Sync 2026-11-21 · jüngstes bestätigtes Signal 2026-10-21"
+        "detail": "205 Artikel · Sync 2026-11-28 · jüngstes bestätigtes Signal 2026-10-21"
       },
       {
         "id": "inbox",
         "label": "TAIL Inbox",
         "status": "ok",
-        "detail": "23610 Inbox-Items · 300 Duplikate · 0 Quellenfehler"
+        "detail": "24048 Inbox-Items · 300 Duplikate · 0 Quellenfehler"
       },
       {
         "id": "forecast_engine",
@@ -210,13 +210,13 @@
       }
     ]
   },
-  "tailIndex": 67,
+  "tailIndex": 66,
   "indexStatus": "orange",
   "executivePulse": {
-    "current": 67,
-    "previous": 68,
+    "current": 66,
+    "previous": 67,
     "status": "orange",
-    "confidence": 71,
+    "confidence": 70,
     "riskPressure": 80,
     "riskFormula": "60% critical segment peak + 40% critical availability peak",
     "coverage": 100,
@@ -225,8 +225,8 @@
       {
         "id": "demand",
         "name": "Nachfrage",
-        "score": 62,
-        "absoluteSeverity": 62,
+        "score": 61,
+        "absoluteSeverity": 61,
         "delta": 0,
         "weight": 0.25,
         "coverage": 100,
@@ -255,39 +255,39 @@
       {
         "id": "aiDemand",
         "name": "AI-Nachfrage",
-        "score": 59,
-        "absoluteSeverity": 59,
+        "score": 57,
+        "absoluteSeverity": 57,
         "delta": 0,
         "weight": 0.15,
         "coverage": 100,
         "rawMetric": "Gewicht im Segmentindex: 15%"
       }
     ],
-    "interpretation": "Der MT·AI Executive Pulse liegt bei 67/100. Er ist die feste gewichtete Summe aus 3 Segmentindizes; Datenvertrauen (71/100) und Risikodruck (80/100) werden separat ausgewiesen."
+    "interpretation": "Der MT·AI Executive Pulse liegt bei 66/100. Er ist die feste gewichtete Summe aus 3 Segmentindizes; Datenvertrauen (70/100) und Risikodruck (80/100) werden separat ausgewiesen."
   },
   "markets": [
     {
       "id": "enterprise_ssd",
-      "score": 76,
-      "baseScore": 76,
+      "score": 75,
+      "baseScore": 75,
       "freshShock": 0,
       "freshShockSignalId": null,
-      "indicativeScore": 76,
+      "indicativeScore": 75,
       "sufficientlyCovered": true,
       "status": "orange",
       "signals": 20,
       "articleSignals": 15,
       "operationalSignals": 5,
-      "confidence": 53,
+      "confidence": 52,
       "coverage": 100,
       "drivers": [
         {
           "id": "demand",
           "label": "Nachfrage",
-          "score": 70,
-          "confidence": 74,
+          "score": 69,
+          "confidence": 73,
           "evidenceCount": 5,
-          "pressure": 70,
+          "pressure": 69,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -296,7 +296,7 @@
           "id": "pricing",
           "label": "Preisdynamik",
           "score": 72,
-          "confidence": 58,
+          "confidence": 57,
           "evidenceCount": 3,
           "pressure": 61,
           "relief": 0,
@@ -307,7 +307,7 @@
           "id": "availability",
           "label": "Verfügbarkeit / Allocation",
           "score": 87,
-          "confidence": 24,
+          "confidence": 23,
           "evidenceCount": 5,
           "pressure": 77,
           "relief": 0,
@@ -317,10 +317,10 @@
         {
           "id": "aiDemand",
           "label": "AI-Nachfrage",
-          "score": 59,
+          "score": 57,
           "confidence": 90,
           "evidenceCount": 3,
-          "pressure": 59,
+          "pressure": 57,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -330,26 +330,26 @@
     },
     {
       "id": "server_dram",
-      "score": 70,
-      "baseScore": 70,
+      "score": 69,
+      "baseScore": 69,
       "freshShock": 0,
       "freshShockSignalId": null,
-      "indicativeScore": 70,
+      "indicativeScore": 69,
       "sufficientlyCovered": true,
       "status": "orange",
       "signals": 19,
       "articleSignals": 17,
       "operationalSignals": 2,
-      "confidence": 71,
+      "confidence": 70,
       "coverage": 100,
       "drivers": [
         {
           "id": "demand",
           "label": "Nachfrage",
-          "score": 58,
+          "score": 57,
           "confidence": 90,
           "evidenceCount": 5,
-          "pressure": 58,
+          "pressure": 57,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -357,10 +357,10 @@
         {
           "id": "pricing",
           "label": "Preisdynamik",
-          "score": 61,
+          "score": 60,
           "confidence": 95,
           "evidenceCount": 2,
-          "pressure": 61,
+          "pressure": 60,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -369,7 +369,7 @@
           "id": "availability",
           "label": "Verfügbarkeit / Allocation",
           "score": 86,
-          "confidence": 39,
+          "confidence": 38,
           "evidenceCount": 5,
           "pressure": 72,
           "relief": 0,
@@ -379,10 +379,10 @@
         {
           "id": "aiDemand",
           "label": "AI-Nachfrage",
-          "score": 58,
+          "score": 57,
           "confidence": 90,
           "evidenceCount": 3,
-          "pressure": 58,
+          "pressure": 57,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -392,26 +392,26 @@
     },
     {
       "id": "supply_chain",
-      "score": 66,
-      "baseScore": 66,
+      "score": 65,
+      "baseScore": 65,
       "freshShock": 0,
       "freshShockSignalId": null,
-      "indicativeScore": 66,
+      "indicativeScore": 65,
       "sufficientlyCovered": true,
       "status": "orange",
       "signals": 33,
       "articleSignals": 30,
       "operationalSignals": 3,
-      "confidence": 47,
+      "confidence": 46,
       "coverage": 80,
       "drivers": [
         {
           "id": "demand",
           "label": "Nachfrage",
-          "score": 53,
+          "score": 52,
           "confidence": 84,
           "evidenceCount": 2,
-          "pressure": 53,
+          "pressure": 52,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -431,7 +431,7 @@
           "id": "availability",
           "label": "Verfügbarkeit / Allocation",
           "score": 78,
-          "confidence": 33,
+          "confidence": 31,
           "evidenceCount": 5,
           "pressure": 67,
           "relief": 0,
@@ -441,10 +441,10 @@
         {
           "id": "aiDemand",
           "label": "AI-Nachfrage",
-          "score": 53,
+          "score": 52,
           "confidence": 84,
           "evidenceCount": 2,
-          "pressure": 53,
+          "pressure": 52,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -454,11 +454,11 @@
     },
     {
       "id": "hbm",
-      "score": 55,
-      "baseScore": 55,
+      "score": 54,
+      "baseScore": 54,
       "freshShock": 0,
       "freshShockSignalId": null,
-      "indicativeScore": 55,
+      "indicativeScore": 54,
       "sufficientlyCovered": true,
       "status": "yellow",
       "signals": 31,
@@ -470,10 +470,10 @@
         {
           "id": "demand",
           "label": "Nachfrage",
-          "score": 60,
+          "score": 58,
           "confidence": 91,
           "evidenceCount": 5,
-          "pressure": 60,
+          "pressure": 58,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -481,10 +481,10 @@
         {
           "id": "pricing",
           "label": "Preisdynamik",
-          "score": 51,
+          "score": 50,
           "confidence": 89,
           "evidenceCount": 1,
-          "pressure": 51,
+          "pressure": 50,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -492,134 +492,10 @@
         {
           "id": "availability",
           "label": "Verfügbarkeit / Allocation",
-          "score": 53,
+          "score": 52,
           "confidence": 88,
           "evidenceCount": 5,
-          "pressure": 53,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        },
-        {
-          "id": "aiDemand",
-          "label": "AI-Nachfrage",
-          "score": 59,
-          "confidence": 91,
-          "evidenceCount": 5,
-          "pressure": 59,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        }
-      ],
-      "label": "HBM"
-    },
-    {
-      "id": "ai_infrastructure",
-      "score": 55,
-      "baseScore": 55,
-      "freshShock": 0,
-      "freshShockSignalId": null,
-      "indicativeScore": 55,
-      "sufficientlyCovered": true,
-      "status": "yellow",
-      "signals": 90,
-      "articleSignals": 88,
-      "operationalSignals": 2,
-      "confidence": 81,
-      "coverage": 100,
-      "drivers": [
-        {
-          "id": "demand",
-          "label": "Nachfrage",
-          "score": 61,
-          "confidence": 92,
-          "evidenceCount": 5,
-          "pressure": 61,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        },
-        {
-          "id": "pricing",
-          "label": "Preisdynamik",
-          "score": 48,
-          "confidence": 82,
-          "evidenceCount": 3,
-          "pressure": 48,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        },
-        {
-          "id": "availability",
-          "label": "Verfügbarkeit / Allocation",
-          "score": 50,
-          "confidence": 85,
-          "evidenceCount": 5,
-          "pressure": 50,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        },
-        {
-          "id": "aiDemand",
-          "label": "AI-Nachfrage",
-          "score": 67,
-          "confidence": 52,
-          "evidenceCount": 5,
-          "pressure": 67,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        }
-      ],
-      "label": "AI Infrastructure"
-    },
-    {
-      "id": "semiconductors",
-      "score": 51,
-      "baseScore": 51,
-      "freshShock": 0,
-      "freshShockSignalId": null,
-      "indicativeScore": 51,
-      "sufficientlyCovered": true,
-      "status": "yellow",
-      "signals": 31,
-      "articleSignals": 31,
-      "operationalSignals": 0,
-      "confidence": 88,
-      "coverage": 100,
-      "drivers": [
-        {
-          "id": "demand",
-          "label": "Nachfrage",
-          "score": 59,
-          "confidence": 91,
-          "evidenceCount": 5,
-          "pressure": 59,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        },
-        {
-          "id": "pricing",
-          "label": "Preisdynamik",
-          "score": 50,
-          "confidence": 85,
-          "evidenceCount": 2,
-          "pressure": 50,
-          "relief": 0,
-          "operationalFloor": 0,
-          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
-        },
-        {
-          "id": "availability",
-          "label": "Verfügbarkeit / Allocation",
-          "score": 45,
-          "confidence": 86,
-          "evidenceCount": 5,
-          "pressure": 45,
+          "pressure": 52,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -636,15 +512,139 @@
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
         }
       ],
+      "label": "HBM"
+    },
+    {
+      "id": "ai_infrastructure",
+      "score": 54,
+      "baseScore": 54,
+      "freshShock": 0,
+      "freshShockSignalId": null,
+      "indicativeScore": 54,
+      "sufficientlyCovered": true,
+      "status": "yellow",
+      "signals": 90,
+      "articleSignals": 88,
+      "operationalSignals": 2,
+      "confidence": 81,
+      "coverage": 100,
+      "drivers": [
+        {
+          "id": "demand",
+          "label": "Nachfrage",
+          "score": 59,
+          "confidence": 92,
+          "evidenceCount": 5,
+          "pressure": 59,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        },
+        {
+          "id": "pricing",
+          "label": "Preisdynamik",
+          "score": 47,
+          "confidence": 82,
+          "evidenceCount": 3,
+          "pressure": 47,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        },
+        {
+          "id": "availability",
+          "label": "Verfügbarkeit / Allocation",
+          "score": 49,
+          "confidence": 85,
+          "evidenceCount": 5,
+          "pressure": 49,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        },
+        {
+          "id": "aiDemand",
+          "label": "AI-Nachfrage",
+          "score": 67,
+          "confidence": 51,
+          "evidenceCount": 5,
+          "pressure": 67,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        }
+      ],
+      "label": "AI Infrastructure"
+    },
+    {
+      "id": "semiconductors",
+      "score": 50,
+      "baseScore": 50,
+      "freshShock": 0,
+      "freshShockSignalId": null,
+      "indicativeScore": 50,
+      "sufficientlyCovered": true,
+      "status": "yellow",
+      "signals": 31,
+      "articleSignals": 31,
+      "operationalSignals": 0,
+      "confidence": 88,
+      "coverage": 100,
+      "drivers": [
+        {
+          "id": "demand",
+          "label": "Nachfrage",
+          "score": 58,
+          "confidence": 91,
+          "evidenceCount": 5,
+          "pressure": 58,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        },
+        {
+          "id": "pricing",
+          "label": "Preisdynamik",
+          "score": 48,
+          "confidence": 85,
+          "evidenceCount": 2,
+          "pressure": 48,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        },
+        {
+          "id": "availability",
+          "label": "Verfügbarkeit / Allocation",
+          "score": 44,
+          "confidence": 86,
+          "evidenceCount": 5,
+          "pressure": 44,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        },
+        {
+          "id": "aiDemand",
+          "label": "AI-Nachfrage",
+          "score": 56,
+          "confidence": 91,
+          "evidenceCount": 5,
+          "pressure": 56,
+          "relief": 0,
+          "operationalFloor": 0,
+          "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
+        }
+      ],
       "label": "Semiconductors"
     },
     {
       "id": "nand",
-      "score": 51,
-      "baseScore": 51,
+      "score": 49,
+      "baseScore": 49,
       "freshShock": 0,
       "freshShockSignalId": null,
-      "indicativeScore": 51,
+      "indicativeScore": 49,
       "sufficientlyCovered": true,
       "status": "yellow",
       "signals": 14,
@@ -656,10 +656,10 @@
         {
           "id": "demand",
           "label": "Nachfrage",
-          "score": 60,
+          "score": 58,
           "confidence": 90,
           "evidenceCount": 2,
-          "pressure": 60,
+          "pressure": 58,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -667,10 +667,10 @@
         {
           "id": "pricing",
           "label": "Preisdynamik",
-          "score": 63,
-          "confidence": 73,
+          "score": 62,
+          "confidence": 72,
           "evidenceCount": 4,
-          "pressure": 63,
+          "pressure": 62,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -678,10 +678,10 @@
         {
           "id": "availability",
           "label": "Verfügbarkeit / Allocation",
-          "score": 35,
+          "score": 34,
           "confidence": 89,
           "evidenceCount": 5,
-          "pressure": 35,
+          "pressure": 34,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -689,10 +689,10 @@
         {
           "id": "aiDemand",
           "label": "AI-Nachfrage",
-          "score": 60,
+          "score": 58,
           "confidence": 90,
           "evidenceCount": 1,
-          "pressure": 60,
+          "pressure": 58,
           "relief": 0,
           "operationalFloor": 0,
           "formula": "max(pressure - relief × reliefOffset, operationalFloor)"
@@ -994,7 +994,7 @@
         "S-AUTO-4463e0ea1a29b160b3a1ab39",
         "S-AUTO-8a5701d057f8b4f60e46ba88"
       ],
-      "lastUpdated": "2026-11-21T22:21:33.135Z"
+      "lastUpdated": "2026-11-28T14:22:04.914Z"
     },
     {
       "id": "hbm",
@@ -1214,7 +1214,7 @@
         "S-AUTO-965c715ae023d058ae2744d3",
         "S-AUTO-71c3683003af3ba1b1c73a28"
       ],
-      "lastUpdated": "2026-11-21T22:21:33.135Z"
+      "lastUpdated": "2026-11-28T14:22:04.914Z"
     },
     {
       "id": "nand",
@@ -1300,7 +1300,7 @@
         "S-AUTO-fb8d49d0e82132264c37322c",
         "S-AUTO-cf8223b527b2aa7b2cbc326a"
       ],
-      "lastUpdated": "2026-11-21T22:21:33.135Z"
+      "lastUpdated": "2026-11-28T14:22:04.915Z"
     },
     {
       "id": "enterprise_ssd",
@@ -1381,7 +1381,7 @@
         "S-AUTO-187e0074ddff73d87b471af4",
         "S-AUTO-cf8223b527b2aa7b2cbc326a"
       ],
-      "lastUpdated": "2026-11-21T22:21:33.135Z"
+      "lastUpdated": "2026-11-28T14:22:04.915Z"
     },
     {
       "id": "ai_infrastructure",
@@ -1723,16 +1723,16 @@
         "S-TAIL-DAILY-HEARTBEAT",
         "S-AUTO-cf8223b527b2aa7b2cbc326a"
       ],
-      "lastUpdated": "2026-11-21T22:21:33.135Z"
+      "lastUpdated": "2026-11-28T14:22:04.915Z"
     }
   ],
   "indexCalculation": {
-    "asOf": "2026-11-21",
+    "asOf": "2026-11-28",
     "evidenceAsOf": "2026-09-11",
     "formulaRevision": "1.4",
-    "baselineAsOf": "2026-11-21"
+    "baselineAsOf": "2026-11-28"
   },
-  "executiveSummary": "TAIL steht auf 67/100. Enterprise SSD, Server DRAM / RDIMM, Supply Chain sind die kritischsten Felder. Die Plattform liest 205 Knowledge-Base-Artikel und erzeugt 5 Forecasts aus referenzierten Signalen statt statischen Dashboard-Werten.",
+  "executiveSummary": "TAIL steht auf 66/100. Enterprise SSD, Server DRAM / RDIMM, Supply Chain sind die kritischsten Felder. Die Plattform liest 205 Knowledge-Base-Artikel und erzeugt 5 Forecasts aus referenzierten Signalen statt statischen Dashboard-Werten.",
   "topSignals": [
     {
       "id": "S-2026-08-15-01",
@@ -1896,12 +1896,12 @@
         ],
         "methodologyNote": "Die Szenariogewichte sind subjektive, evidenzgestützte Einschätzungen und keine statistisch geschätzten Eintrittshäufigkeiten.",
         "public": true,
-        "currentScore": 70,
+        "currentScore": 69,
         "currentStatus": "orange",
-        "confidence": 71,
+        "confidence": 70,
         "coverage": 100,
         "asOf": "2026-09-04",
-        "indexAsOf": "2026-11-21"
+        "indexAsOf": "2026-11-28"
       },
       {
         "marketId": "enterprise_ssd",
@@ -2335,12 +2335,12 @@
         ],
         "methodologyNote": "Marktdruckindex und Preisforecast bleiben getrennt. Szenariogewichte 50/20/30 sind HEURISTIC, keine statistisch kalibrierten Ereignishäufigkeiten. Fehlende Daten sind kein Entspannungssignal; korrelierte Evidenz wird nicht doppelt gezählt.",
         "public": true,
-        "currentScore": 76,
+        "currentScore": 75,
         "currentStatus": "orange",
-        "confidence": 53,
+        "confidence": 52,
         "coverage": 100,
         "asOf": "2026-09-05",
-        "indexAsOf": "2026-11-21"
+        "indexAsOf": "2026-11-28"
       }
     ]
   }

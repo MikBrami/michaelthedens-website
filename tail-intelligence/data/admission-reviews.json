@@ -61419,6 +61419,134 @@
       "contractVersion": 3,
       "model": "gpt-5-mini",
       "responseId": "resp_0cfa3c56e476aa8f006b021942796887d2831e12b9069f93dd"
+    },
+    {
+      "decision": "watchlist",
+      "title": "SK hynix klärt: Solidigm‑NAND‑Investitionsentscheidung weiterhin unentschieden",
+      "fact": "Bericht (Inbox‑Link) behauptet, SK hynix habe klargestellt, dass eine Investitionsentscheidung in eine Solidigm‑NAND‑Fabrik noch nicht gefallen sei.",
+      "placement": "Geographie/Domain: USA / Solidigm NAND‑Fabrik (Unternehmens‑/Fabrikscope) / kurzfristig (nahe Zukunft, 2026–2027).",
+      "mechanism": "Eine verschobene oder nicht getroffene Investitionsentscheidung verzögert qualifizierte Lieferungen (keine kurzfristige capacity_relief), wodurch erwartete NAND-/Enterprise‑SSD‑Bits später in den Markt kommen und die kurzfristige Verfügbarkeit nicht verbessert wird.",
+      "predictionId": "OUTLOOK-enterprise_ssd",
+      "predictionImpact": "Verzögerte Investitionsentscheidung erhöht das Risiko, dass kurzfristige Enterprise‑SSD‑Verfügbarkeit und Preisdruck unverändert bleiben oder sich verschärfen, statt sich 2027 spürbar zu entspannen.",
+      "falsifier": "Bis 2027-01-28 veröffentlicht SK hynix eine öffentliche, primäre Bestätigung (Pressemitteilung, SEC‑Filing oder verbindliche Zulassungs-/Genehmigungsakte) mit konkretem Investitionsbetrag, bestätigtem Fabrikstandort, Baubeginn‑Datum und einer quantifizierbaren Shipments‑/Kapazitätsprognose (z. B. qualifizierte eSSD‑Shipments in Q3–Q4 2027).",
+      "nextReview": "2027-01-28",
+      "eventDate": "2026-11-28",
+      "novelty": "Behauptet neue Klarstellung zu einer Investitionsentscheidung; jedoch unklarer Primärbeleg und keine neuen quantitativen Daten.",
+      "duplicateOf": "",
+      "evidenceStatus": "NOT PROVEN",
+      "classification": "Signal",
+      "scoreBreakdown": {
+        "sourceQuality": 10,
+        "novelty": 8,
+        "thesisRelevance": 12,
+        "forecastImpact": 8,
+        "falsifiability": 6,
+        "timeSensitivity": 6
+      },
+      "markets": [
+        "nand",
+        "enterprise_ssd"
+      ],
+      "driverScope": [
+        "availability"
+      ],
+      "signal": "negative_supply",
+      "severity": 20,
+      "confidence": 40,
+      "indexImpact": false,
+      "indexEvidence": {
+        "metricType": "none",
+        "marketId": "",
+        "observation": ""
+      },
+      "redPencilPass": false,
+      "sources": [],
+      "reason": "Die Inbox‑Kandidatur berichtet, SK hynix habe eine Klarstellung veröffentlicht, dass eine Investitionsentscheidung für eine Solidigm‑NAND‑Fabrik 'undecided' (weiterhin unentschieden) sei. Ich konnte die angegebene Originalquelle (Globe/Google‑RSS Link) beim Prüfversuch nicht als primären, verifizierbaren Artikel öffnen oder extrahieren. Wesentliche Anforderungen für eine Aufnahme wurden nicht erfüllt: kein primärer, direkt zugänglicher Beleg (Pressemitteilung, Unternehmens‑Statement, SEC/Finanzmeldung), keine quantitativen Angaben (Investitionssumme, Standortdetails, Baubeginn, erwartete Bit‑Shipments) und keine direkte, datierten Aussage von SK hynix oder Solidigm, die die behauptete Reichweite/Scope verifiziert.\n\nOhne einen primären Beleg bleibt die Behauptung unproven. Zudem fehlt ein klarer, testbarer Mechanismus mit Messgrößen (z. B. beobachtbare qualifizierte Shipments, Lead‑Time‑Änderung oder verbindliche Kapazitätsangabe) und damit auch ein belastbarer Indexnachweis. Deshalb ist der Kandidat derzeit nur auf Watchlist‑Stufe: er ist relevant für die OUTLOOK‑Enterprise_SSD‑Dimension (Availability/NAND) — könnte die kurzfristige Entspannung verzögern — aber er genügt nicht den Aufnahmeanforderungen für VERIFIED DATA oder Akzeptanz.\n\nEmpfohlene nächste Schritte: 1) Prüfen Sie primäre SK hynix/ Solidigm Pressemitteilungen, SEC‑Filing (oder koreanische Finanzaufsichtsmeldungen) und glaubwürdige Agenturmeldungen (Reuters, Bloomberg, FT) für 2026‑11‑28 bis 2027‑01‑28; 2) Falls ein primärer Beleg auftaucht, aktualisiere ich die Aufnahme mit exaktem Zitat, Datum, Investitionssumme, Standort und beobachtbaren Auswirkungen auf Shipments/Lead‑Times. Solange kein primärer Beleg vorliegt, verbleibt der Kandidat in Watchlist mit nächster Prüfung am 2027-01-28.",
+      "candidateId": "9d82889b95b3a0cd4473",
+      "candidateKey": "6fc28f22b4a1650533af407f",
+      "reviewedAt": "2026-11-28T14:21:17.481Z",
+      "priorityScore": 50,
+      "gateReasons": [
+        "primary source not retrieved",
+        "unverified evidence",
+        "red-pencil check incomplete",
+        "below admission threshold"
+      ],
+      "contractVersion": 3,
+      "model": "gpt-5-mini",
+      "responseId": "resp_062779c05721e74b006b0ae344dad887d19ab7d8981b575d7d"
+    },
+    {
+      "decision": "watchlist",
+      "title": "Micron-Aktie über $1.000 (19‑Sep‑2026 behauptet); JPMorgan‑Zitat nicht verifizierbar",
+      "fact": "Behauptung: Micron Technology (MU) durchbrach die Marke von US$1.000 (aktienkurs‑Schluss/Intraday) und wurde zusammen mit Sandisk und weiteren Branchengrößen auf Allzeithochs genannt; zusätzlich wurde ein JPMorgan‑Zitat zur Memory‑'Supercycle'‑These („higher and longer“) zitiert.",
+      "placement": "Geographie: USA (Nasdaq, MU). Domäne: Public equity / Memory‑Markt. Layer: Preis‑/Markt‑Signal (Aktienkurs als Marktpreis‑Signal). Datum des beobachteten Ereignisses in der Quelle: 2026-09-18.",
+      "mechanism": "Angebots‑/Nachfrage‑Mechanismus: Starke AI‑Memory‑Nachfrage (HBM/Server‑DRAM) erhöht Investorenerwartungen zu zukünftigen Erträgen, treibt Aktienbewertungen und Analysten‑Aufschläge; damit wird das Kurs‑Signal als indirekter Indikator für anhaltende Nachfrage bzw. knappe Bit‑Supply interpretiert.",
+      "predictionId": "P-2026-07-20-04",
+      "predictionImpact": "Signal unterstützt die These, dass Memory 2027 knapp bleibt und positive Preis-/Renditedynamik anhalten könnte (zeigt Marktteilnehmer‑Preiserwartungen und Nachfragestärke).",
+      "falsifier": "Bis 2027-12-31: Micron‑Aktie dauerhaft (≥30 Kalendertage) unter US$600 notiert ODER zwei aufeinanderfolgende Quartale (Q3+Q4 2027) zeigen rückläufige Vertrags‑DRAM‑Preise ≥10% pro Quartal mit paralleler Normalisierung der Lead‑Times (auf <8 Wochen). Wenn beides eintritt, entkräftet dies die Interpretation, dass das Kursereignis ein robustes Indiz für anhaltende strukturelle Knappheit ist.",
+      "nextReview": "2027-12-31",
+      "eventDate": "2026-09-18",
+      "novelty": "Die Beobachtung eines Aktienkurs‑Sprungs ist nicht per se neu; die Kombination mit einem angeblichen JPMorgan‑Zitat wäre neu, wurde aber nicht primär verifiziert.",
+      "duplicateOf": "",
+      "evidenceStatus": "NOT PROVEN",
+      "classification": "Signal",
+      "scoreBreakdown": {
+        "sourceQuality": 12,
+        "novelty": 10,
+        "thesisRelevance": 18,
+        "forecastImpact": 16,
+        "falsifiability": 10,
+        "timeSensitivity": 6
+      },
+      "markets": [
+        "dram",
+        "server_dram",
+        "ai_infrastructure"
+      ],
+      "driverScope": [
+        "demand",
+        "pricing",
+        "aiDemand"
+      ],
+      "signal": "price_up",
+      "severity": 40,
+      "confidence": 60,
+      "indexImpact": false,
+      "indexEvidence": {
+        "metricType": "none",
+        "marketId": "",
+        "observation": ""
+      },
+      "redPencilPass": false,
+      "sources": [
+        {
+          "url": "https://watcher.guru/news/micron-stock-could-be-headed-back-to-its-all-time-high",
+          "label": "Marktbericht (Watcher.guru) — Kursrückeroberung der $1,000‑Marke (2026-09-18)",
+          "kind": "secondary",
+          "supports": "Bericht dokumentiert, dass Micron am 2026-09-18 die $1,000‑Marke zurückeroberte (Schlusskursangaben)."
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-could-see-sizable-141451008.html",
+          "label": "Yahoo Finance / Berichterstattung zu Kursanstieg und Analystenreaktionen (Sep 18, 2026)",
+          "kind": "secondary",
+          "supports": "Zusammenfassung von Analystenkommentaren und Kursbewegung am 2026-09-18."
+        }
+      ],
+      "reason": "Die Kernpreisbehauptung (Micron > US$1.000 am 2026-09-18) ist durch mehrere Marktberichte gestützt. Die zugeordnete Behauptung, JPMorgan habe die Memory‑'Supercycle' als 'higher and longer' formuliert und das Kursereignis in diesem Kontext eingeordnet, konnte mit dem verfügbaren Suchbudget nicht als Primärquelle (JPMorgan‑Research oder offizielles Zitat) verifiziert. Ohne das JPMorgan‑Primärzitat bleibt die Kandidatenmeldung unvollständig und potenziell irreführend (Mix aus beobachtetem Kursereignis und nicht‑verifiziertem Analystenzitat). Daher wird die Aufnahme in die TAIL‑Datenbank zurückgestellt (watchlist) bis die JPMorgan‑Quelle oder ein gleichwertig primärer Nachweis verfügbar ist. Opponierende Evidenz (z. B. spätere Kurs‑/Lead‑Time‑Normalisierung oder Analysten, die Preisdruck erwarten) wurde nicht eindeutig gefunden, daher verbleibt mittlere Einschätzung von Relevanz/Impact. Hinweis: Index‑/Vertragspreisdaten fehlen — deshalb indexImpact=false und evidenceStatus NOT PROVEN.",
+      "candidateId": "cf23964830fc8731e3eb",
+      "candidateKey": "8d6d68ece32fd07cc96c7865",
+      "reviewedAt": "2026-11-28T14:22:02.834Z",
+      "priorityScore": 72,
+      "gateReasons": [
+        "primary source not retrieved",
+        "unverified evidence",
+        "red-pencil check incomplete",
+        "below admission threshold"
+      ],
+      "contractVersion": 3,
+      "model": "gpt-5-mini",
+      "responseId": "resp_0b927d27d2614166006b0ae35d9ba087d1bae940b9c913df4f"
     }
   ]
 }
